@@ -12,7 +12,7 @@ It does work, however there are some limitations. SMS Popup cannot delete messag
 Yes it does (but only for SMS of course). However the limitations mentioned in the above question still apply. Also in versions of Android before KitKat the "inbox" intent (that is triggered when you choose inbox or from the notifications tray when you have multiple unread messages) will not take you to the Hangouts app. This is a limitation I have not found a workaround for yet. In Android 4.4 KitKat and above the Hangouts app (and any other default SMS app) should be triggered correctly in all cases.
 
 ### The contact photo in the popup doesn't use the user's facebook photo, even though it shows in the system contact manager, why? ###
-Unfortunately the official Facebook Android application doesn't allow third part apps to access the photos it pulls down.  As a workaround, use an app like [SyncMyPix](http://www.appbrain.com/app/com.nloko.android.syncmypix) to synchronize your facebook contact photos to your gmail (and therefore main phone) contacts list.
+Unfortunately the official Facebook Android application doesn't allow third part apps to access the photos it pulls down.  As a workaround, use an app like [HaxSync](https://play.google.com/store/apps/details?id=org.mots.haxsync) to synchronize your facebook contact photos to your gmail (and therefore main phone) contacts list.
 
 ### I like/don't like the new Quick Reply feature introduced in v1, can I turn it back on/off? ###
 ~~You can revert back to the old Reply functionality very easily: Go into SMS Popup -> Additional Settings -> Button Configuration -> Button 3 Configuration -> Change this to "Reply" (instead of "Quick Reply").  This button will now start your system messaging app again.~~
