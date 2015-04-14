@@ -6,7 +6,7 @@ This guide will teach you how to merge the translation done in launchpad to the 
 
 # Details #
 
-  * Get smspopup src code from http://code.google.com/p/android-smspopup/source/checkout
+  * Get smspopup source code from https://github.com/everythingandroid/android-smspopup/
   * Get android2po from http://github.com/miracle2k/android2po
   * Follow the installation instructions for android2po. In my case was:
 
