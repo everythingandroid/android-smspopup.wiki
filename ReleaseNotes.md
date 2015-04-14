@@ -1,6 +1,6 @@
 # Release Notes #
   * **v1.3.0** (Nov 14, 2013)
-    * Add better support for Android 4.4 KitKat (see [FAQ](http://goo.gl/XYXzSC) for limitations)
+    * Add better support for Android 4.4 KitKat (see [FAQ](https://github.com/everythingandroid/android-smspopup/wiki/FAQ) for limitations)
     * Add better support for Hangouts as SMS app
     * Bug fixes
   * **v1.2.4** (May 6, 2012)
